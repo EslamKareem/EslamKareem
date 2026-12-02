@@ -50,7 +50,7 @@
   <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=EslamKareem&layout=compact&theme=tokyonight" alt="Top Languages" />
 </p>
 
-### 🔥 GitHub Streak
+### 🫨 For your ADHD
 <p align="center">
   <img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" />
 </p>
